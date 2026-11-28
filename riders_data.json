@@ -6466,7 +6466,7 @@
       "price": 16,
       "pcs_rank": 91,
       "pcs_link": "https://www.procyclingstats.com/rider/valentin-paret-peintre",
-      "is_out": false
+      "is_out": true
     },
     {
       "name": "E. SVESTAD-BÅRDSENG",
@@ -6690,7 +6690,7 @@
       "price": 15,
       "pcs_rank": 9999,
       "pcs_link": "https://www.procyclingstats.com/rider/raul-garcia-pierna",
-      "is_out": false
+      "is_out": true
     },
     {
       "name": "C. UIJTDEBROEKS",
@@ -6754,7 +6754,7 @@
       "price": 10,
       "pcs_rank": 9999,
       "pcs_link": "https://www.procyclingstats.com/rider/gianmarco-garofoli",
-      "is_out": false
+      "is_out": true
     },
     {
       "name": "M. WENZEL",
@@ -6898,7 +6898,7 @@
       "price": 16,
       "pcs_rank": 9999,
       "pcs_link": "https://www.procyclingstats.com/rider/pablo-castrillo-zapater",
-      "is_out": false
+      "is_out": true
     },
     {
       "name": "G. MARTIN GUYONNET",
@@ -6914,7 +6914,7 @@
       "price": 16,
       "pcs_rank": 9999,
       "pcs_link": "https://www.procyclingstats.com/rider/guillaume-martin",
-      "is_out": false
+      "is_out": true
     },
     {
       "name": "B. ARMIRAIL",
@@ -7010,7 +7010,7 @@
       "price": 12,
       "pcs_rank": 9999,
       "pcs_link": "https://www.procyclingstats.com/rider/george-bennett",
-      "is_out": false
+      "is_out": true
     },
     {
       "name": "R. DEBRUYNE",
@@ -7026,7 +7026,7 @@
       "price": 13,
       "pcs_rank": 9999,
       "pcs_link": "https://www.procyclingstats.com/rider/ramses-debruyne",
-      "is_out": false
+      "is_out": true
     },
     {
       "name": "M. CORT NIELSEN",
@@ -7794,7 +7794,7 @@
       "price": 10,
       "pcs_rank": 9999,
       "pcs_link": "https://www.procyclingstats.com/rider/xabier-mikel-azparren-irurzun",
-      "is_out": false
+      "is_out": true
     },
     {
       "name": "J. MOSCA",
@@ -7970,7 +7970,7 @@
       "price": 10,
       "pcs_rank": 9999,
       "pcs_link": "https://www.procyclingstats.com/rider/koen-bouwman",
-      "is_out": false
+      "is_out": true
     },
     {
       "name": "D. VAN BEKKUM",
@@ -8386,7 +8386,7 @@
       "price": 6,
       "pcs_rank": 9999,
       "pcs_link": "https://www.procyclingstats.com/rider/paul-ourselin",
-      "is_out": false
+      "is_out": true
     },
     {
       "name": "D. URIARTE BELZUNEGI",
@@ -8434,7 +8434,7 @@
       "price": 7,
       "pcs_rank": 9999,
       "pcs_link": "https://www.procyclingstats.com/rider/jorge-arcas",
-      "is_out": false
+      "is_out": true
     },
     {
       "name": "R. ROCHAS",
@@ -8677,6 +8677,6 @@
       "is_out": false
     }
   ],
-  "updated_at": "November 28, 2026 at 12:56 AM",
+  "updated_at": "November 28, 2026 at 11:13 PM",
   "tdffemmes": []
 }
